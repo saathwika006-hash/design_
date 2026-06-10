@@ -1,0 +1,164 @@
+If you want to create an Education Mobile App Design in Figma, follow this step-by-step design process:
+
+Step 1: Understand the Problem
+
+Before designing, decide:
+
+What is the app for?
+Who will use it? (Students, Teachers, Parents)
+What features will it have?
+
+Example:
+
+Student Login
+Course List
+Video Lessons
+Quiz Section
+Progress Tracking
+Step 2: Research Similar Apps
+
+Look at educational apps such as:
+
+Duolingo
+Khan Academy
+BYJU'S
+
+Observe:
+
+Colors
+Layouts
+Navigation
+Buttons
+Step 3: Create User Flow
+
+Draw how users move through the app.
+
+Example:
+
+Splash Screen
+      ↓
+Login / Sign Up
+      ↓
+Home Page
+      ↓
+Course List
+      ↓
+Course Details
+      ↓
+Video Lesson
+      ↓
+Quiz
+      ↓
+Result
+Step 4: Create Wireframes (Low-Fidelity Design)
+
+Wireframes are simple sketches without colors.
+
+Example Screens:
+
+Screen 1: Login
+-------------------
+|     LOGO        |
+|                 |
+| Email           |
+| Password        |
+|                 |
+| [ Login ]       |
+| Sign Up         |
+-------------------
+Screen 2: Home
+-------------------
+| Welcome Student |
+| Search Course   |
+|                 |
+| Mathematics     |
+| Science         |
+| English         |
+-------------------
+Step 5: Open Figma
+
+Go to:
+
+Figma Official Website
+
+Create account
+Click New Design File
+Select Mobile Frame
+Choose Android or iPhone size
+Step 6: Design High-Fidelity Screens
+
+Add:
+
+Colors
+Icons
+Images
+Buttons
+Typography
+
+Suggested Colors:
+
+Blue (#2563EB)
+White (#FFFFFF)
+Light Gray (#F5F5F5)
+
+Fonts:
+
+Poppins
+Inter
+Roboto
+Step 7: Create Screens
+
+Design these screens:
+
+Splash Screen
+Login Screen
+Sign Up Screen
+Home Screen
+Course List
+Course Details
+Video Lesson
+Quiz Screen
+Progress Screen
+Profile Screen
+Step 8: Add Prototype
+
+In Figma:
+
+Select a button
+Click Prototype
+Connect screens
+Set interaction to On Click
+
+Example:
+
+Login Button → Home Screen
+Course Card → Course Details
+Start Quiz → Quiz Screen
+Step 9: Test the Design
+
+Check:
+
+Is navigation easy?
+Are buttons visible?
+Is text readable?
+Is the layout clean?
+Step 10: Export and Submit
+Save the Figma file.
+Export screens as PNG/PDF if required.
+Share the Figma link with your teacher.
+For your assignment, a good Education App structure is:
+
+App Name: LearnHub
+
+Screens:
+
+Splash
+Login
+Home
+Courses
+Video Lessons
+Quiz
+Progress Report
+Profile
+
+This is a complete wireframing and UI design workflow that is suitable for a college project and easy to build in Figma.

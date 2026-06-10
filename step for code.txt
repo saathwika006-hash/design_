@@ -1,0 +1,80 @@
+For an Education App (LearnHub), these examples can help you understand the structure and screen layout visually.
+
+1. App Flow Structure
+
+Flow Example:
+
+Splash Screen
+      ↓
+Login / Sign Up
+      ↓
+Home Dashboard
+      ↓
+Course Categories
+      ↓
+Course Details
+      ↓
+Video Lessons
+      ↓
+Quiz
+      ↓
+Progress Report
+      ↓
+Profile
+2. Low-Fidelity Wireframe Examples
+
+These show:
+
+Simple boxes and placeholders
+No colors
+Focus on layout and navigation
+3. High-Fidelity Education App UI
+
+These examples include:
+
+Colors
+Icons
+Images
+Professional layouts
+4. Suggested Screen Structure for Your Figma Project
+Screen 1: Splash Screen
+App Logo
+App Name (LearnHub)
+Screen 2: Login
+Email Field
+Password Field
+Login Button
+Sign Up Link
+Screen 3: Home
+Welcome Message
+Search Bar
+Course Categories
+Recommended Courses
+Screen 4: Course Details
+Course Image
+Course Description
+Start Learning Button
+Screen 5: Video Lesson
+Video Player
+Lesson Notes
+Next Lesson Button
+Screen 6: Quiz
+Question
+Multiple Choice Options
+Submit Button
+Screen 7: Progress
+Progress Bar
+Completed Courses
+Scores
+Screen 8: Profile
+Student Name
+Achievements
+Settings
+Figma Page Organization
+Page 1 → Research
+Page 2 → User Flow
+Page 3 → Wireframes
+Page 4 → Final UI Design
+Page 5 → Prototype
+
+This structure looks professional and is commonly used for college UI/UX assignments.
