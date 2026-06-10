@@ -1,18 +1,18 @@
 # design_
-1. App Name
+# App Name
 EduLearn – Smart Learning Platform
-2. Splash Screen
+# Splash Screen
 Welcome to EduLearn
 Learn Anytime, Anywhere
 Button: Get Started
-3. Login Screen
+# Login Screen
 Title: Login
 Email Address
 Password
 Forgot Password?
 Login Button
 Sign Up Button
-4. Home Screen
+# Home Screen
 Categories
 Mathematics
 Science
@@ -24,14 +24,14 @@ Python Programming
 Web Development
 Machine Learning Basics
 Data Structures
-5. Course Details Screen
+# Course Details Screen
 Python Programming
 Instructor: John Smith
 Duration: 8 Weeks
 Description:
 Learn Python from basic to advanced concepts including variables, loops, functions, and projects.
 Button: Enroll Now
-6. My Learning Screen
+# My Learning Screen
 Enrolled Courses
 Python Programming (60% Completed)
 Web Development (30% Completed)
